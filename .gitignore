@@ -1,0 +1,21 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*_cache/
+*_files/
+*.log
+*.tex
+
+# Raw data contains personal names: never commit it
+data/raw/*
+!data/raw/README.md
+
+# Intermediate outputs
+data/clean/clean-data.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
